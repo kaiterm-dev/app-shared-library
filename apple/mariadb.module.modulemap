@@ -1,0 +1,4 @@
+module MariaDBConnectorC {
+    umbrella header "mysql.h"
+    export *
+}

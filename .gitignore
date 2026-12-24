@@ -1,0 +1,17 @@
+**/.cxx/
+**/.externalNativeBuild/
+**/build/
+*.hprof
+*.iml
+*.jks
+*.keystore
+*.log
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+.vscode/
+/apple/*.xcframework/
+/shared/src/*/cpp/lib/
+captures/
+local.properties
